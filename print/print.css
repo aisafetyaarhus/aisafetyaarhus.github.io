@@ -74,14 +74,14 @@ h1, h2, h3 {
 .flyer-sub {
   margin: 7mm 0 0;
   font-size: 9mm;
-  color: #C9D6DB;
+  color: #FFFFFF;
 }
 
 .flyer-dolphin {
   position: absolute;
   right: calc(18mm + var(--b));
-  bottom: 25mm;
-  width: 96mm;
+  bottom: 14mm;
+  width: 104mm;
   height: auto;
 }
 
@@ -98,17 +98,7 @@ h1, h2, h3 {
   letter-spacing: -0.01em;
 }
 
-.flyer-top-facts {
-  position: absolute;
-  left: calc(24mm + var(--b));
-  bottom: 11mm;
-  margin: 0;
-  color: var(--mint);
-  font-size: 7mm;
-  font-weight: 800;
-}
 
-.flyer-top-facts i,
 .flyer-facts i {
   margin: 0 5mm;
   font-style: normal;
