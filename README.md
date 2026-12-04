@@ -12,7 +12,7 @@ The form asks for your name, your email and what you would like to learn about o
 
 ## What We Do
 
-- **Reading group:** we read and discuss one paper at a time, from interpretability and evaluations to oversight and governance.
+- **Reading group:** every other week we read and discuss one paper, from interpretability and evaluations to oversight and governance.
 - **Small projects:** short team projects that reproduce or test a published result, sized for people new to the field.
 - **Talks and meetups:** informal meetings with people who work on safe AI in Aarhus, in Denmark and abroad.
 
@@ -32,7 +32,7 @@ AI safety events in Aarhus and Denmark, run by other groups:
 
 ## Who We Are
 
-AI Safety Aarhus is organised by Jady Pamella, PhD fellow at Aarhus University. To get in touch, use the sign-up form.
+AI Safety Aarhus is organised by Jady Pamella, PhD fellow at Aarhus University. To get in touch, write to jady.pamella@ece.au.dk or use the sign-up form.
 
 ## About This Repository
 

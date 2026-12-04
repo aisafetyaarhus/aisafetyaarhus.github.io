@@ -1,20 +1,34 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Safety Aarhus</title>
-  <meta name="description" content="AI Safety Aarhus is a new group in Aarhus for anyone who wants to learn about and discuss AI safety. No machine learning background is needed.">
+  <title>AI Safety Aarhus: Building the AI Safety Community in Aarhus</title>
+  <meta name="description" content="AI Safety Aarhus is a new group in Aarhus for anyone who wants to learn about and discuss AI safety. A reading group every other week, small projects and events. No machine learning background is needed.">
   <link rel="canonical" href="https://aisafetyaarhus.github.io/">
   <meta property="og:title" content="AI Safety Aarhus">
   <meta property="og:description" content="Building the AI safety community in Aarhus. Open to everyone, no machine learning background needed.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aisafetyaarhus.github.io/">
   <meta property="og:image" content="https://aisafetyaarhus.github.io/assets/og-image.png">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1720" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <!-- Runs before the first paint so a saved theme never flashes the other one. -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=IBM+Plex+Mono:wght@500&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -23,6 +37,7 @@
     "name": "AI Safety Aarhus",
     "url": "https://aisafetyaarhus.github.io/",
     "logo": "https://aisafetyaarhus.github.io/assets/favicon.png",
+    "email": "jady.pamella@ece.au.dk",
     "description": "A group in Aarhus for anyone who wants to learn about and discuss AI safety."
   }
   </script>
@@ -31,97 +46,162 @@
 <!--
     ================================================================
 
-    ❤️ This website was developed with love and dedication by Jady Pamella
-    🌐 Portfolio: https://jadypamella.com
+    This website was developed with love and dedication by Jady Pamella
+    Portfolio: https://jadypamella.com
 
     ================================================================
 -->
-  <div class="topbar">
-    <p>First meeting in spring 2027 <a href="#join">Register your interest</a></p>
+  <a class="skip" href="#list">Skip to content</a>
+
+  <div class="bar">
+    <p>First meeting in spring 2027 <a href="#about">Register your interest &rarr;</a></p>
   </div>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="AI Safety Aarhus, back to the top">
-      <img class="brand-lockup only-light" src="assets/lockup-light.png" alt="AI Safety Aarhus" width="1090" height="157">
-      <img class="brand-lockup only-dark" src="assets/lockup-dark.png" alt="AI Safety Aarhus" width="1090" height="157">
+      <img class="brand-mark only-light" src="assets/symbol-light.svg" alt="" width="157" height="77">
+      <img class="brand-mark only-dark" src="assets/symbol-dark.svg" alt="" width="157" height="77">
+      <span class="brand-name">AI Safety <span class="brand-city">Aarhus</span></span>
     </a>
-    <a class="button button-small" href="#join">Join the Group</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#list" data-jump="reading-group">Reading Group</a></li>
+        <li><a href="#list" data-jump="event">Events</a></li>
+        <li><a href="#list" data-jump="getting-started">Start Here</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <a class="cta" href="#about">Join the Group</a>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-text">
-        <h1>AI Safety <span class="hero-city">Aarhus</span></h1>
-        <p class="tagline">Building the AI safety community in Aarhus</p>
-        <p class="lead">A new group for anyone who wants to learn about and discuss AI safety: how to make AI systems do what we intend and how society can govern them. Everyone is welcome, from any field or none. No machine learning background is needed.</p>
-        <a class="button" href="#join">Join the Group</a>
-      </div>
-      <img class="hero-symbol" src="assets/symbol-dark.svg" alt="" width="315" height="154">
-    </section>
+  <section class="intro" id="top">
+    <div class="intro-text">
+      <p class="eyebrow">AI Safety Aarhus</p>
+      <h1>Building the AI safety community in Aarhus</h1>
+      <p class="lead">We read papers together every other week, run small projects and meet people working on safe AI. Everyone is welcome, from any field or none. No machine learning background is needed.</p>
+    </div>
+    <img class="intro-mark only-light" src="assets/symbol-light.svg" alt="" width="315" height="154">
+    <img class="intro-mark only-dark" src="assets/symbol-dark.svg" alt="" width="315" height="154">
+  </section>
 
-    <section class="section" aria-labelledby="what-title">
-      <h2 id="what-title">What We Do</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Reading Group</h3>
-          <p>We read and discuss one paper at a time, from interpretability and evaluations to oversight and governance.</p>
-        </article>
-        <article class="card">
-          <h3>Small Projects</h3>
-          <p>Short team projects that reproduce or test a published result, sized for people new to the field.</p>
-        </article>
-        <article class="card">
-          <h3>Talks and Meetups</h3>
-          <p>Informal meetings with people who work on safe AI in Aarhus, in Denmark and abroad.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section-dark" aria-labelledby="first-title">
-      <div class="first-meeting">
-        <div>
-          <h2 id="first-title">First Meeting</h2>
-          <p class="meta">Spring 2027, date and room to be announced</p>
-          <p>A kick-off for anyone curious about AI safety. We will plan the first term together and choose what to read.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="events-title">
-      <h2 id="events-title">Happening Around Us</h2>
-      <p>AI safety events in Aarhus and Denmark that members may want to join. They are run by other groups.</p>
-      <ul class="events">
-        <li class="event">
-          <p class="event-date">Mondays, 14:00</p>
-          <h3><a href="https://aisilab.github.io/ai-safety-readings/" target="_blank" rel="noopener">AI Safety Readings</a></h3>
-          <p>Weekly reading group on interpretability, control and alignment at the University of Southern Denmark, in hybrid format. Everyone is welcome.</p>
-        </li>
-        <li class="event">
-          <p class="event-date">Wednesday 9 December 2026, 15:00 to 18:00</p>
-          <h3><a href="https://www.au.dk/ai-exchange/events/show/artikel/aarhus-agentic-ai-exchange-2" target="_blank" rel="noopener">Aarhus Agentic AI Exchange #2</a></h3>
-          <p>From models to agents: reasoning, action and social judgment. AIAS, Høegh-Guldbergs Gade 6B, Aarhus.</p>
-        </li>
-        <li class="event">
-          <p class="event-date">Saturday 27 February 2027, 10:00 to 20:00</p>
-          <h3><a href="https://aisafetyconference.dk" target="_blank" rel="noopener">Danish AI Safety Conference</a></h3>
-          <p>A free national conference on technical AI safety and governance in Brøndby, in English.</p>
-        </li>
+  <main id="list">
+    <aside>
+      <h2>Filter By</h2>
+      <ul class="filters">
+        <li><button type="button" aria-pressed="false" data-filter="reading-group">Reading Group</button></li>
+        <li><button type="button" aria-pressed="false" data-filter="event">Event</button></li>
+        <li><button type="button" aria-pressed="false" data-filter="project">Project</button></li>
+        <li><button type="button" aria-pressed="false" data-filter="interpretability">Interpretability</button></li>
+        <li><button type="button" aria-pressed="false" data-filter="getting-started">Getting Started</button></li>
       </ul>
-    </section>
+    </aside>
 
-    <section class="section" id="join" aria-labelledby="join-title">
-      <h2 id="join-title">Join the Group</h2>
-      <p>Tell us your name, your email and what you would like to learn about or discuss. We will contact you about the first meeting.</p>
-      <div class="actions">
-        <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdGWiOwQ1su3Fn2p07xMiUgVgm_V2buCT7Jbk_GhCmSqkudmw/viewform" target="_blank" rel="noopener">Open the Sign-Up Form</a>
-        <a class="button button-outline" href="https://chat.whatsapp.com/Knl0bq2DGrHAA7vHfpgq3S" target="_blank" rel="noopener">Join the WhatsApp Group</a>
-      </div>
-      <p class="note">The form is a Google Form. Your name and email are used only to contact you about the group.</p>
-    </section>
+    <div class="list">
+      <article class="item big" data-tags="event">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Event</li></ul>
+          <h2><a href="#about">First Meeting: Why AI Safety, and What Should We Read?</a></h2>
+          <p class="meta">AI Safety Aarhus &middot; Spring 2027, date and room to be announced</p>
+          <p class="text">A kick-off for anyone curious about AI safety. We will plan the first term together and choose the readings.</p>
+        </div>
+        <div class="thumb thumb-night" aria-hidden="true"><img src="assets/symbol-dark.svg" alt="" width="315" height="154"></div>
+      </article>
+
+      <article class="item" data-tags="reading-group">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Reading Group</li></ul>
+          <h2><a href="#about">Reading Group, Every Other Week</a></h2>
+          <p class="meta">AI Safety Aarhus &middot; From spring 2027</p>
+          <p class="text">One paper per session on interpretability, evaluations, oversight or governance. One person presents for 15 minutes, then we discuss.</p>
+        </div>
+      </article>
+
+      <article class="item" data-tags="project">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Project</li></ul>
+          <h2><a href="#about">Small Projects</a></h2>
+          <p class="meta">AI Safety Aarhus &middot; Open for collaborators</p>
+          <p class="text">Short team projects that reproduce or test a published result, sized for people new to the field.</p>
+        </div>
+        <div class="thumb thumb-day" aria-hidden="true">
+          <img class="only-light" src="assets/symbol-light.svg" alt="" width="315" height="154">
+          <img class="only-dark" src="assets/symbol-dark.svg" alt="" width="315" height="154">
+        </div>
+      </article>
+
+      <article class="item" data-tags="event">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Event</li></ul>
+          <h2><a href="https://www.au.dk/ai-exchange/events/show/artikel/aarhus-agentic-ai-exchange-2" target="_blank" rel="noopener">Aarhus Agentic AI Exchange #2</a></h2>
+          <p class="meta">AIAS, Aarhus &middot; Wednesday 9 December 2026, 15:00 to 18:00</p>
+          <p class="text">From models to agents: reasoning, action and social judgment. Høegh-Guldbergs Gade 6B, Aarhus.</p>
+        </div>
+      </article>
+
+      <article class="item" data-tags="event">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Event</li></ul>
+          <h2><a href="https://aisafetyconference.dk" target="_blank" rel="noopener">Danish AI Safety Conference</a></h2>
+          <p class="meta">Brøndby &middot; Saturday 27 February 2027, 10:00 to 20:00</p>
+          <p class="text">A free national conference on technical AI safety and governance, in English.</p>
+        </div>
+      </article>
+
+      <article class="item" data-tags="getting-started reading-group">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Getting Started</li><li class="tag">Reading Group</li></ul>
+          <h2><a href="https://aisilab.github.io/ai-safety-readings/" target="_blank" rel="noopener">AI Safety Readings at SDU, Mondays at 14:00</a></h2>
+          <p class="meta">University of Southern Denmark &middot; Link post</p>
+          <p class="text">A weekly reading group on interpretability, control and alignment in Odense, in hybrid format. Anyone can join on Zoom.</p>
+        </div>
+      </article>
+
+      <article class="item" data-tags="reading-group interpretability">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Reading Group</li><li class="tag">Interpretability</li></ul>
+          <h2><a href="https://openreview.net/forum?id=gpt1K3Ia4D" target="_blank" rel="noopener">Reading: Training Honesty Adapters To Detect Deception in LLMs</a></h2>
+          <p class="meta">Read at the SDU reading group &middot; 23 November 2026</p>
+          <p class="text">A LoRA adapter that asks a model whether it hid a behaviour, tested on AuditBench.</p>
+        </div>
+      </article>
+
+      <article class="item" data-tags="getting-started">
+        <div class="body">
+          <ul class="tags" aria-label="Topics"><li class="tag">Getting Started</li></ul>
+          <h2><a href="https://bluedot.org/" target="_blank" rel="noopener">Start Here: Free Courses on Technical AI Safety and Governance</a></h2>
+          <p class="meta">BlueDot Impact &middot; Link post</p>
+          <p class="text">Short online courses that many people in the field took first.</p>
+        </div>
+      </article>
+
+      <p class="empty" hidden>Nothing here yet. Try another filter.</p>
+    </div>
   </main>
 
+  <section class="about" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <div>
+      <p>AI Safety Aarhus is a new group in Aarhus for people who want AI systems to be understood and kept under control. We start in spring 2027 with a reading group every other week, small projects and talks.</p>
+      <p>Organiser: Jady Pamella, PhD fellow at Aarhus University. Write to <a href="mailto:jady.pamella@ece.au.dk">jady.pamella@ece.au.dk</a> with any question.</p>
+      <p>Registering takes a minute: your name, your email and what you would like to learn about. We only write to you about the group.</p>
+      <div class="actions">
+        <a class="cta cta-large" href="https://docs.google.com/forms/d/e/1FAIpQLSdGWiOwQ1su3Fn2p07xMiUgVgm_V2buCT7Jbk_GhCmSqkudmw/viewform" target="_blank" rel="noopener">Register your interest</a>
+        <a class="cta cta-outline" href="https://chat.whatsapp.com/Knl0bq2DGrHAA7vHfpgq3S" target="_blank" rel="noopener">Join the WhatsApp Group</a>
+      </div>
+    </div>
+  </section>
+
   <footer class="site-footer">
-    <p>AI Safety Aarhus, organised by Jady Pamella, PhD fellow at Aarhus University.</p>
+    <div>
+      <span>AI Safety Aarhus &middot; Aarhus, Denmark &middot; <a href="mailto:jady.pamella@ece.au.dk">jady.pamella@ece.au.dk</a></span>
+      <span>A community group, not an official Aarhus University body.</span>
+    </div>
   </footer>
 
   <script src="main.js"></script>
