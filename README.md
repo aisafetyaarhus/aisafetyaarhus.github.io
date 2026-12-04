@@ -12,7 +12,7 @@ The form asks for your name, your email and what you would like to learn about o
 
 ## What We Do
 
-- **Reading group:** every other week we read and discuss one paper, from interpretability and evaluations to oversight and governance.
+- **Reading group:** every other week we review news and papers, from general to technical.
 - **Small projects:** short team projects that reproduce or test a published result, sized for people new to the field.
 - **Talks and meetups:** informal meetings with people who work on safe AI in Aarhus, in Denmark and abroad.
 
