@@ -80,8 +80,8 @@ h1, h2, h3 {
 .flyer-dolphin {
   position: absolute;
   right: calc(18mm + var(--b));
-  bottom: 12mm;
-  width: 104mm;
+  bottom: 25mm;
+  width: 96mm;
   height: auto;
 }
 
@@ -92,12 +92,23 @@ h1, h2, h3 {
   margin: 0;
   padding-bottom: 6mm;
   border-bottom: 1mm solid var(--deep);
-  color: var(--green);
-  font-size: 8.5mm;
+  color: var(--deep);
+  font-size: 12mm;
   font-weight: 800;
   letter-spacing: -0.01em;
 }
 
+.flyer-top-facts {
+  position: absolute;
+  left: calc(24mm + var(--b));
+  bottom: 11mm;
+  margin: 0;
+  color: var(--mint);
+  font-size: 7mm;
+  font-weight: 800;
+}
+
+.flyer-top-facts i,
 .flyer-facts i {
   margin: 0 5mm;
   font-style: normal;
@@ -113,7 +124,7 @@ h1, h2, h3 {
 .flyer-rows li {
   display: grid;
   grid-template-columns: 36mm 1fr;
-  align-items: baseline;
+  align-items: center;
   padding: 5mm 0;
   border-bottom: 0.4mm solid #DFE6E8;
 }
