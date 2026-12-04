@@ -6,6 +6,7 @@ AI Safety Aarhus is a new group in Aarhus for anyone who wants to learn about an
 
 - Sign-up form: https://docs.google.com/forms/d/e/1FAIpQLSdGWiOwQ1su3Fn2p07xMiUgVgm_V2buCT7Jbk_GhCmSqkudmw/viewform
 - Website: https://aisafetyaarhus.github.io
+- WhatsApp group: https://chat.whatsapp.com/Knl0bq2DGrHAA7vHfpgq3S
 
 The form asks for your name, your email and what you would like to learn about or discuss. We use your name and email only to contact you about the group.
 

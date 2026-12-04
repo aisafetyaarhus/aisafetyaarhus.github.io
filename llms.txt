@@ -5,5 +5,6 @@
 - Activities: a reading group, small team projects and informal talks and meetups.
 - First meeting: spring 2027, date and room to be announced.
 - Sign-up: https://docs.google.com/forms/d/e/1FAIpQLSdGWiOwQ1su3Fn2p07xMiUgVgm_V2buCT7Jbk_GhCmSqkudmw/viewform
+- WhatsApp group: https://chat.whatsapp.com/Knl0bq2DGrHAA7vHfpgq3S
 - Organiser: Jady Pamella, PhD fellow at Aarhus University.
 - Other AI safety events listed on the site: AI Safety Readings at the University of Southern Denmark (Mondays 14:00, hybrid), Aarhus Agentic AI Exchange #2 at AIAS (9 December 2026, 15:00 to 18:00), Danish AI Safety Conference in Brøndby (27 February 2027).
