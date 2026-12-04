@@ -24,7 +24,7 @@
 
   --pad: clamp(1.5rem, 5vw, 6rem);
   --sans: "Plus Jakarta Sans", system-ui, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --tag-font: "Open Sans", system-ui, sans-serif;
   --radius: 1rem;
   --space-1: 0.5rem;
   --space-2: 1rem;
@@ -347,7 +347,7 @@ aside h2 {
   border-radius: 999px;
   background: var(--chip);
   color: var(--chip-ink);
-  font: 500 0.75rem/1 var(--mono);
+  font: 600 0.8125rem/1 var(--tag-font);
 }
 
 .item h2 {
@@ -409,31 +409,132 @@ aside h2 {
   color: var(--muted);
 }
 
-.about {
+/* Events run by other groups, in the card style of the first published version. */
+.events-section {
   display: grid;
   grid-template-columns: clamp(13.75rem, 20vw, 20rem) minmax(0, 1fr);
   gap: clamp(2rem, 4vw, 4.5rem);
-  padding: var(--space-8) var(--pad);
-  border-top: 1px solid var(--line);
+  padding: 0 var(--pad) var(--space-8);
+}
+
+.events-intro h2 {
+  margin: 0 0 var(--space-2);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.events-intro p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.events {
+  display: grid;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event {
+  padding: var(--space-3);
+  border-left: 4px solid var(--green);
+  border-radius: 0 var(--radius) var(--radius) 0;
   background: var(--surface);
 }
 
-.about h2 {
+.event-date {
+  margin: 0 0 0.25rem;
+  color: var(--accent);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.event h3 {
+  margin: 0 0 var(--space-1);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.event h3 a { text-decoration: none; }
+
+.event h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.event p:last-child {
   margin: 0;
   color: var(--muted);
-  font-size: 1rem;
-  font-weight: 500;
 }
 
-.about p {
+/* The join card repeats the deck cover: deep background, sky city, mint tagline. */
+.join { padding: 0 var(--pad) var(--space-8); }
+
+.join-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding: clamp(2rem, 5vw, 4rem);
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: var(--deep);
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .join-card { background: var(--surface); }
+
+.join-text { flex: 1 1 34rem; }
+
+.join h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.join-city { color: var(--sky); }
+
+.join-tagline {
+  margin: var(--space-1) 0 var(--space-3);
+  color: var(--mint);
+  font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+}
+
+.join-text p:not(.join-tagline) {
   margin: 0 0 var(--space-2);
-  max-width: 70ch;
-  font-size: 1.125rem;
+  max-width: 60ch;
+  color: #C9D6DB;
+  font-size: 1.0625rem;
 }
 
-.about p a {
-  color: var(--accent);
-  font-weight: 600;
+.join-mark {
+  flex: 0 1 22rem;
+  width: min(22rem, 30vw);
+  height: auto;
+}
+
+.join .cta-mint {
+  background: var(--mint);
+  color: var(--deep);
+}
+
+.join .cta-mint:hover { background: var(--sky); }
+
+.join .cta-outline {
+  color: #FFFFFF;
+  border-color: var(--mint);
+}
+
+.join .cta-outline:hover {
+  background: var(--mint);
+  color: var(--deep);
 }
 
 .actions {
@@ -461,7 +562,7 @@ aside h2 {
 
 @media (max-width: 900px) {
   main,
-  .about {
+  .events-section {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-3);
   }
@@ -480,7 +581,8 @@ aside h2 {
 
   nav ul { gap: 1.25rem; }
 
-  .intro-mark { display: none; }
+  .intro-mark,
+  .join-mark { display: none; }
 }
 
 @media (max-width: 720px) {

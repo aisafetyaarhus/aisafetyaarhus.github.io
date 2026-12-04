@@ -28,7 +28,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=IBM+Plex+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&family=Open+Sans:wght@600&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -54,7 +54,7 @@
   <a class="skip" href="#list">Skip to content</a>
 
   <div class="bar">
-    <p>First meeting in spring 2027 <a href="#about">Register your interest &rarr;</a></p>
+    <p>First meeting in spring 2027 <a href="#join">Register your interest &rarr;</a></p>
   </div>
 
   <header class="site-header">
@@ -66,9 +66,9 @@
     <nav aria-label="Main">
       <ul>
         <li><a href="#list" data-jump="reading-group">Reading Group</a></li>
-        <li><a href="#list" data-jump="event">Events</a></li>
+        <li><a href="#events">Events</a></li>
         <li><a href="#list" data-jump="getting-started">Start Here</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#join">About</a></li>
       </ul>
     </nav>
     <div class="header-actions">
@@ -76,7 +76,7 @@
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
       </button>
-      <a class="cta" href="#about">Join the Group</a>
+      <a class="cta" href="#join">Join the Group</a>
     </div>
   </header>
 
@@ -97,7 +97,6 @@
         <li><button type="button" aria-pressed="false" data-filter="reading-group">Reading Group</button></li>
         <li><button type="button" aria-pressed="false" data-filter="event">Event</button></li>
         <li><button type="button" aria-pressed="false" data-filter="project">Project</button></li>
-        <li><button type="button" aria-pressed="false" data-filter="interpretability">Interpretability</button></li>
         <li><button type="button" aria-pressed="false" data-filter="getting-started">Getting Started</button></li>
       </ul>
     </aside>
@@ -106,7 +105,7 @@
       <article class="item big" data-tags="event">
         <div class="body">
           <ul class="tags" aria-label="Topics"><li class="tag">Event</li></ul>
-          <h2><a href="#about">First Meeting: Why AI Safety, and What Should We Read?</a></h2>
+          <h2><a href="#join">First Meeting: Why AI Safety, and What Should We Read?</a></h2>
           <p class="meta">AI Safety Aarhus &middot; Spring 2027, date and room to be announced</p>
           <p class="text">A kick-off for anyone curious about AI safety. We will plan the first term together and choose the readings.</p>
         </div>
@@ -116,7 +115,7 @@
       <article class="item" data-tags="reading-group">
         <div class="body">
           <ul class="tags" aria-label="Topics"><li class="tag">Reading Group</li></ul>
-          <h2><a href="#about">Reading Group, Every Other Week</a></h2>
+          <h2><a href="#join">Reading Group, Every Other Week</a></h2>
           <p class="meta">AI Safety Aarhus &middot; From spring 2027</p>
           <p class="text">One paper per session on interpretability, evaluations, oversight or governance. One person presents for 15 minutes, then we discuss.</p>
         </div>
@@ -125,7 +124,7 @@
       <article class="item" data-tags="project">
         <div class="body">
           <ul class="tags" aria-label="Topics"><li class="tag">Project</li></ul>
-          <h2><a href="#about">Small Projects</a></h2>
+          <h2><a href="#join">Small Projects</a></h2>
           <p class="meta">AI Safety Aarhus &middot; Open for collaborators</p>
           <p class="text">Short team projects that reproduce or test a published result, sized for people new to the field.</p>
         </div>
@@ -135,41 +134,9 @@
         </div>
       </article>
 
-      <article class="item" data-tags="event">
-        <div class="body">
-          <ul class="tags" aria-label="Topics"><li class="tag">Event</li></ul>
-          <h2><a href="https://www.au.dk/ai-exchange/events/show/artikel/aarhus-agentic-ai-exchange-2" target="_blank" rel="noopener">Aarhus Agentic AI Exchange #2</a></h2>
-          <p class="meta">AIAS, Aarhus &middot; Wednesday 9 December 2026, 15:00 to 18:00</p>
-          <p class="text">From models to agents: reasoning, action and social judgment. Høegh-Guldbergs Gade 6B, Aarhus.</p>
-        </div>
-      </article>
 
-      <article class="item" data-tags="event">
-        <div class="body">
-          <ul class="tags" aria-label="Topics"><li class="tag">Event</li></ul>
-          <h2><a href="https://aisafetyconference.dk" target="_blank" rel="noopener">Danish AI Safety Conference</a></h2>
-          <p class="meta">Brøndby &middot; Saturday 27 February 2027, 10:00 to 20:00</p>
-          <p class="text">A free national conference on technical AI safety and governance, in English.</p>
-        </div>
-      </article>
 
-      <article class="item" data-tags="getting-started reading-group">
-        <div class="body">
-          <ul class="tags" aria-label="Topics"><li class="tag">Getting Started</li><li class="tag">Reading Group</li></ul>
-          <h2><a href="https://aisilab.github.io/ai-safety-readings/" target="_blank" rel="noopener">AI Safety Readings at SDU, Mondays at 14:00</a></h2>
-          <p class="meta">University of Southern Denmark &middot; Link post</p>
-          <p class="text">A weekly reading group on interpretability, control and alignment in Odense, in hybrid format. Anyone can join on Zoom.</p>
-        </div>
-      </article>
 
-      <article class="item" data-tags="reading-group interpretability">
-        <div class="body">
-          <ul class="tags" aria-label="Topics"><li class="tag">Reading Group</li><li class="tag">Interpretability</li></ul>
-          <h2><a href="https://openreview.net/forum?id=gpt1K3Ia4D" target="_blank" rel="noopener">Reading: Training Honesty Adapters To Detect Deception in LLMs</a></h2>
-          <p class="meta">Read at the SDU reading group &middot; 23 November 2026</p>
-          <p class="text">A LoRA adapter that asks a model whether it hid a behaviour, tested on AuditBench.</p>
-        </div>
-      </article>
 
       <article class="item" data-tags="getting-started">
         <div class="body">
@@ -184,23 +151,49 @@
     </div>
   </main>
 
-  <section class="about" id="about" aria-labelledby="about-title">
-    <h2 id="about-title">About</h2>
-    <div>
-      <p>AI Safety Aarhus is a new group in Aarhus for people who want AI systems to be understood and kept under control. We start in spring 2027 with a reading group every other week, small projects and talks.</p>
-      <p>Organiser: Jady Pamella, PhD fellow at Aarhus University. Write to <a href="mailto:jady.pamella@ece.au.dk">jady.pamella@ece.au.dk</a> with any question.</p>
-      <p>Registering takes a minute: your name, your email and what you would like to learn about. We only write to you about the group.</p>
-      <div class="actions">
-        <a class="cta cta-large" href="https://docs.google.com/forms/d/e/1FAIpQLSdGWiOwQ1su3Fn2p07xMiUgVgm_V2buCT7Jbk_GhCmSqkudmw/viewform" target="_blank" rel="noopener">Register your interest</a>
-        <a class="cta cta-outline" href="https://chat.whatsapp.com/Knl0bq2DGrHAA7vHfpgq3S" target="_blank" rel="noopener">Join the WhatsApp Group</a>
+  <section class="events-section" id="events" aria-labelledby="events-title">
+    <div class="events-intro">
+      <h2 id="events-title">Happening Around Us</h2>
+      <p>AI safety events in Aarhus and Denmark that members may want to join. They are run by other groups.</p>
+    </div>
+    <ul class="events">
+      <li class="event">
+        <p class="event-date">Mondays, 14:00</p>
+        <h3><a href="https://aisilab.github.io/ai-safety-readings/" target="_blank" rel="noopener">AI Safety Readings</a></h3>
+        <p>Weekly reading group on interpretability, control and alignment at the University of Southern Denmark, in hybrid format. Everyone is welcome.</p>
+      </li>
+      <li class="event">
+        <p class="event-date">Wednesday 9 December 2026, 15:00 to 18:00</p>
+        <h3><a href="https://www.au.dk/ai-exchange/events/show/artikel/aarhus-agentic-ai-exchange-2" target="_blank" rel="noopener">Aarhus Agentic AI Exchange #2</a></h3>
+        <p>From models to agents: reasoning, action and social judgment. AIAS, Høegh-Guldbergs Gade 6B, Aarhus.</p>
+      </li>
+      <li class="event">
+        <p class="event-date">Saturday 27 February 2027, 10:00 to 20:00</p>
+        <h3><a href="https://aisafetyconference.dk" target="_blank" rel="noopener">Danish AI Safety Conference</a></h3>
+        <p>A free national conference on technical AI safety and governance in Brøndby, in English.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="join" id="join" aria-labelledby="join-title">
+    <div class="join-card">
+      <div class="join-text">
+        <h2 id="join-title">Join AI Safety <span class="join-city">Aarhus</span></h2>
+        <p class="join-tagline">Building the AI safety community in Aarhus</p>
+        <p>A new group for people who want AI systems to be understood and kept under control. We start in spring 2027 with a reading group every other week, small projects and talks.</p>
+        <p>Registering takes a minute: your name, your email and what you would like to learn about. We only write to you about the group.</p>
+        <div class="actions">
+          <a class="cta cta-large cta-mint" href="https://docs.google.com/forms/d/e/1FAIpQLSdGWiOwQ1su3Fn2p07xMiUgVgm_V2buCT7Jbk_GhCmSqkudmw/viewform" target="_blank" rel="noopener">Register your interest</a>
+          <a class="cta cta-outline" href="https://chat.whatsapp.com/Knl0bq2DGrHAA7vHfpgq3S" target="_blank" rel="noopener">Join the WhatsApp Group</a>
+        </div>
       </div>
+      <img class="join-mark" src="assets/symbol-dark.svg" alt="" width="315" height="154">
     </div>
   </section>
 
   <footer class="site-footer">
     <div>
       <span>AI Safety Aarhus &middot; Aarhus, Denmark &middot; <a href="mailto:jady.pamella@ece.au.dk">jady.pamella@ece.au.dk</a></span>
-      <span>A community group, not an official Aarhus University body.</span>
     </div>
   </footer>
 
