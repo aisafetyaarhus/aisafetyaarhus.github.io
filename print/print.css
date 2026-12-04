@@ -51,8 +51,8 @@ h1, h2, h3 {
   position: relative;
   background: var(--deep);
   color: #FFFFFF;
-  padding: calc(20mm + var(--b)) calc(24mm + var(--b)) 14mm;
-  min-height: calc(190mm + var(--b));
+  padding: calc(18mm + var(--b)) calc(24mm + var(--b)) 12mm;
+  min-height: calc(158mm + var(--b));
 }
 
 .flyer-name {
@@ -63,9 +63,9 @@ h1, h2, h3 {
 }
 
 .flyer-hook {
-  margin: 14mm 0 0;
+  margin: 11mm 0 0;
   max-width: 190mm;
-  font-size: 24mm;
+  font-size: 22mm;
   line-height: 1.02;
   letter-spacing: -0.035em;
   color: var(--mint);
@@ -81,54 +81,60 @@ h1, h2, h3 {
   position: absolute;
   right: calc(18mm + var(--b));
   bottom: 12mm;
-  width: 118mm;
+  width: 104mm;
   height: auto;
 }
 
+/* Facts on one line over a dark rule, then a numbered list: one line per item keeps the edges straight. */
+.flyer-body { padding: 11mm calc(24mm + var(--b)) 0; }
+
 .flyer-facts {
-  display: flex;
-  justify-content: space-between;
-  gap: 6mm;
-  list-style: none;
   margin: 0;
-  padding: 7mm calc(24mm + var(--b));
-  background: var(--green);
-  color: #FFFFFF;
+  padding-bottom: 6mm;
+  border-bottom: 1mm solid var(--deep);
+  color: var(--green);
   font-size: 8.5mm;
   font-weight: 800;
   letter-spacing: -0.01em;
 }
 
-.flyer-facts li { white-space: nowrap; }
-
-.flyer-body { padding: 14mm calc(24mm + var(--b)) 0; }
-
-.flyer-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 7mm;
+.flyer-facts i {
+  margin: 0 5mm;
+  font-style: normal;
+  color: #B9C6CA;
 }
 
-.flyer-item {
-  background: var(--pale);
-  border-top: 2mm solid var(--green);
-  border-radius: 4mm;
-  padding: 8mm 7mm;
-}
-
-.flyer-item:nth-child(2) { border-top-color: #2B7480; }
-.flyer-item:nth-child(3) { border-top-color: var(--blue); }
-
-.flyer-item h3 {
-  font-size: 7.5mm;
-  line-height: 1.15;
-  margin-bottom: 3.5mm;
-}
-
-.flyer-item p {
-  font-size: 6mm;
-  line-height: 1.35;
+.flyer-rows {
+  list-style: none;
   margin: 0;
+  padding: 0;
+}
+
+.flyer-rows li {
+  display: grid;
+  grid-template-columns: 36mm 1fr;
+  align-items: baseline;
+  padding: 5mm 0;
+  border-bottom: 0.4mm solid #DFE6E8;
+}
+
+.flyer-num {
+  font-size: 17mm;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--mint);
+  -webkit-text-stroke: 0.5mm var(--green);
+}
+
+.flyer-rows h3 {
+  font-size: 9mm;
+  line-height: 1.1;
+}
+
+.flyer-rows p {
+  margin: 2mm 0 0;
+  font-size: 6.5mm;
+  line-height: 1.35;
   color: var(--muted);
 }
 
@@ -139,7 +145,7 @@ h1, h2, h3 {
   justify-content: space-between;
   gap: 10mm;
   margin: 0 calc(24mm + var(--b)) var(--b);
-  padding: 10mm 0 14mm;
+  padding: 8mm 0 12mm;
 }
 
 .flyer-label {
