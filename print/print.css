@@ -35,100 +35,163 @@ h1, h2, h3 {
 /* ---------- A3 flyer, portrait ---------- */
 @page { size: A3 portrait; margin: 0; }
 
+/* --b is the bleed. The print-shop version sets it to 3 mm with the class "bleed". */
+.flyer { --b: 0mm; }
+.bleed .flyer { --b: 3mm; }
+
 .flyer {
-  width: 297mm;
-  height: 420mm;
+  width: calc(297mm + 2 * var(--b));
+  height: calc(420mm + 2 * var(--b));
   display: flex;
   flex-direction: column;
   overflow: hidden;
 }
 
 .flyer-top {
+  position: relative;
   background: var(--deep);
   color: #FFFFFF;
-  padding: 22mm 24mm 16mm;
+  padding: calc(20mm + var(--b)) calc(24mm + var(--b)) 14mm;
+  min-height: calc(190mm + var(--b));
 }
 
-.flyer-top h1 {
-  font-size: 27mm;
-  line-height: 1;
+.flyer-name {
+  margin: 0;
+  font-size: 13mm;
+  font-weight: 800;
+  letter-spacing: -0.02em;
 }
 
-.flyer-top .tagline {
-  font-size: 11mm;
-  margin: 8mm 0 0;
+.flyer-hook {
+  margin: 14mm 0 0;
+  max-width: 190mm;
+  font-size: 24mm;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: var(--mint);
+}
+
+.flyer-sub {
+  margin: 7mm 0 0;
+  font-size: 9mm;
+  color: #C9D6DB;
 }
 
 .flyer-dolphin {
-  display: block;
-  width: 135mm;
+  position: absolute;
+  right: calc(18mm + var(--b));
+  bottom: 12mm;
+  width: 118mm;
   height: auto;
-  margin: 6mm 0 0 auto;
 }
 
-.flyer-body {
-  flex: 1;
-  padding: 14mm 24mm 0;
+.flyer-facts {
+  display: flex;
+  justify-content: space-between;
+  gap: 6mm;
+  list-style: none;
+  margin: 0;
+  padding: 7mm calc(24mm + var(--b));
+  background: var(--green);
+  color: #FFFFFF;
+  font-size: 8.5mm;
+  font-weight: 800;
+  letter-spacing: -0.01em;
 }
 
-.flyer-lead {
-  font-size: 7.5mm;
-  line-height: 1.4;
-  margin: 0 0 10mm;
-}
+.flyer-facts li { white-space: nowrap; }
+
+.flyer-body { padding: 14mm calc(24mm + var(--b)) 0; }
 
 .flyer-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 7mm;
-  margin: 0 0 10mm;
 }
 
 .flyer-item {
   background: var(--pale);
-  border-radius: 5mm;
-  padding: 7mm;
+  border-top: 2mm solid var(--green);
+  border-radius: 4mm;
+  padding: 8mm 7mm;
 }
 
+.flyer-item:nth-child(2) { border-top-color: #2B7480; }
+.flyer-item:nth-child(3) { border-top-color: var(--blue); }
+
 .flyer-item h3 {
-  font-size: 7mm;
-  margin-bottom: 3mm;
+  font-size: 7.5mm;
+  line-height: 1.15;
+  margin-bottom: 3.5mm;
 }
 
 .flyer-item p {
-  font-size: 5.5mm;
+  font-size: 6mm;
   line-height: 1.35;
   margin: 0;
   color: var(--muted);
 }
 
 .flyer-join {
+  flex: 1;
   display: flex;
   align-items: center;
-  gap: 14mm;
-  border-top: 1.2mm solid var(--green);
-  margin: 0 24mm;
-  padding: 12mm 0 18mm;
+  justify-content: space-between;
+  gap: 10mm;
+  margin: 0 calc(24mm + var(--b)) var(--b);
+  padding: 10mm 0 14mm;
 }
 
-.flyer-qr {
-  width: 80mm;
-  height: 80mm;
-}
-
-.flyer-join h2 {
-  font-size: 15mm;
+.flyer-label {
+  margin: 0;
   color: var(--green);
+  font-size: 8mm;
+  font-weight: 800;
+  text-transform: none;
 }
 
-.flyer-join p {
-  font-size: 7mm;
-  margin: 4mm 0 0;
+.flyer-meeting h2 {
+  margin: 2mm 0 0;
+  font-size: 17mm;
+  line-height: 1;
 }
+
+.flyer-meeting p:last-child {
+  margin: 5mm 0 0;
+  font-size: 7.5mm;
+  color: var(--muted);
+}
+
+.flyer-codes {
+  display: flex;
+  align-items: flex-end;
+  gap: 8mm;
+}
+
+.flyer-code {
+  margin: 0;
+  text-align: center;
+}
+
+.qr-main { width: 66mm; height: 66mm; display: block; }
+.qr-small { width: 48mm; height: 48mm; display: block; margin: 0 auto; }
+
+.flyer-code figcaption {
+  margin-top: 2mm;
+  font-size: 5.5mm;
+  line-height: 1.3;
+}
+
+.flyer-code strong {
+  display: block;
+  font-weight: 800;
+}
+
+.flyer-code span { color: var(--muted); }
 
 .flyer-url {
-  font-weight: 800;
-  color: var(--blue);
+  font-weight: 700;
+  color: var(--blue) !important;
 }
 
 /* ---------- 16:9 slide ---------- */

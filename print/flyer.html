@@ -3,41 +3,57 @@
 <head>
   <meta charset="utf-8">
   <title>AI Safety Aarhus Flyer (A3)</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=block">
   <link rel="stylesheet" href="print.css">
 </head>
 <body>
+  <!-- Add the class "bleed" to body for the print-shop version with 3 mm bleed on every side. -->
   <div class="flyer">
     <section class="flyer-top">
-      <h1>AI Safety <span class="city">Aarhus</span></h1>
-      <p class="tagline">Building the AI safety community in Aarhus</p>
+      <p class="flyer-name">AI Safety <span class="city">Aarhus</span></p>
+      <h1 class="flyer-hook">Will AI do what we want it to?</h1>
+      <p class="flyer-sub">Come and find out with us.</p>
       <img class="flyer-dolphin" src="../assets/symbol-dark.svg" alt="">
     </section>
 
+    <ul class="flyer-facts">
+      <li>Free</li>
+      <li>Every other week</li>
+      <li>Any field, no coding needed</li>
+    </ul>
+
     <section class="flyer-body">
-      <p class="flyer-lead">A new group for anyone who wants to learn about and discuss AI safety: how to make AI systems do what we intend and how society can govern them. Everyone is welcome, from any field or none. No machine learning background is needed.</p>
       <div class="flyer-list">
         <div class="flyer-item">
-          <h3>Reading Group</h3>
-          <p>We review news and papers, from general to technical.</p>
+          <h3>Talk About the News</h3>
+          <p>We review AI news and papers, from general to technical.</p>
         </div>
         <div class="flyer-item">
-          <h3>Small Projects</h3>
-          <p>Short team projects for people new to the field.</p>
+          <h3>Build Something Small</h3>
+          <p>Join a short team project that tests a published result.</p>
         </div>
         <div class="flyer-item">
-          <h3>Talks and Meetups</h3>
-          <p>Meet people working on safe AI in Aarhus and beyond.</p>
+          <h3>Meet the People</h3>
+          <p>Meet people in Aarhus who work on safe AI.</p>
         </div>
       </div>
     </section>
 
     <section class="flyer-join">
-      <img class="flyer-qr" src="qr-site.svg" alt="QR code to aisafetyaarhus.github.io">
-      <div>
-        <h2>Join the Group</h2>
-        <p>First meeting in spring 2027.</p>
-        <p>Scan the code or visit<br><span class="flyer-url">aisafetyaarhus.github.io</span></p>
+      <div class="flyer-meeting">
+        <p class="flyer-label">First Meeting</p>
+        <h2>Spring 2027</h2>
+        <p>Scan to get the date first.</p>
+      </div>
+      <div class="flyer-codes">
+        <figure class="flyer-code">
+          <img class="qr-main" src="qr-site.svg" alt="QR code to aisafetyaarhus.github.io">
+          <figcaption><strong>Sign up</strong><span class="flyer-url">aisafetyaarhus.github.io</span></figcaption>
+        </figure>
+        <figure class="flyer-code">
+          <img class="qr-small" src="qr-whatsapp.svg" alt="QR code to the AI Safety Aarhus WhatsApp group">
+          <figcaption><strong>WhatsApp group</strong><span>Join the chat</span></figcaption>
+        </figure>
       </div>
     </section>
   </div>
