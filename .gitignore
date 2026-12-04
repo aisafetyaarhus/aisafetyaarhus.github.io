@@ -14,3 +14,8 @@ backup/
 .idea/
 *.log
 logs/
+
+# Generated print outputs live in the group folder in Google Drive.
+print/*.pdf
+print/*.pptx
+print/ai-safety-aarhus-*.png

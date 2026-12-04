@@ -23,6 +23,10 @@ The logo files come from the group folder in Google Drive (`Projetos/AI Safety/L
 
 The page links to a Google Form owned by the organiser's Google account. It asks for name, email, what the person would like to learn about or discuss and consent to store the name and email. The answers stay in that account.
 
+## Print Material
+
+The `print/` folder holds the sources of the A3 flyer and the 16:9 slide, both with a QR code to the site. `qr-site.svg` and `qr-site.png` encode https://aisafetyaarhus.github.io. `node print/render.mjs` renders `ai-safety-aarhus-flyer-A3.pdf`, a preview PNG and `ai-safety-aarhus-slide.png` with the Chrome that listens on port 9334. The slide PPTX is built from that PNG with python-pptx. The generated files are not in the repository: they are kept in the group folder in Google Drive (`Projetos/AI Safety/Divulgação`).
+
 ## Run Locally
 
 Open `index.html` in a browser, or serve the folder with `python3.12 -m http.server 8000` and open http://localhost:8000.
