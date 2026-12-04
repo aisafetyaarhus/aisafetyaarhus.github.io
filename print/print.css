@@ -169,6 +169,12 @@ h1, h2, h3 {
   color: var(--muted);
 }
 
+/* One line, so it is set smaller than the other bottom text. */
+.flyer-meeting .flyer-cta {
+  font-size: 5.6mm;
+  white-space: nowrap;
+}
+
 .flyer-codes {
   display: flex;
   align-items: flex-end;
