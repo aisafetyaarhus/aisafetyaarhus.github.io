@@ -19,3 +19,4 @@ logs/
 print/*.pdf
 print/*.pptx
 print/ai-safety-aarhus-*.png
+print/out/

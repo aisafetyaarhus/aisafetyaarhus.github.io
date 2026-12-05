@@ -36,4 +36,4 @@ AI Safety Aarhus is organised by Jady Pamella, PhD fellow at Aarhus University. 
 
 ## About This Repository
 
-This repository holds the group's website, the A3 flyer and the presentation slide. The logo is a faceted dolphin based on the Aarhus University seal.
+This repository holds the group's website, the A3 flyer and the presentation slide. The logo is a faceted dolphin based on the Aarhus University seal. How to remake the flyer, the icons and the logo images is in [print/README.md](print/README.md).
