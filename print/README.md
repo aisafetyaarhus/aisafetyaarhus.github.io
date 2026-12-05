@@ -68,11 +68,15 @@ Drawn by `lowpoly.py` in the style of the logo: Delaunay triangles from mint to 
 
 Generated with Canva AI in December 2026 and kept for posts and slides. It is an AI image: the buildings are inspired by Aarhus (ARoS, the Cathedral, the Iceberg) and are not exact. Use `skyline-aarhus.svg` when the buildings have to be right.
 
-## The Slide
+## The Slides
 
-![16:9 slide](previews/slide.png)
+![Slide 1](previews/slides-s1.png)
 
-`slide.html` is a single 16:9 slide for announcing the group in other events. `render.py` renders it to `print/out/ai-safety-aarhus-slide.png`.
+![Slide 2](previews/slides-s2.png)
+
+`slides.html` holds two 16:9 slides in the flyer's look, for presenting the group at other events: the question and the three reasons, then the first meeting with both QR codes. `render.py` renders them to `print/out/ai-safety-aarhus-slides.pptx` (one picture per slide, with speaker notes) and `.pdf`. To change a word, edit `slides.html` and render again.
+
+`slide.html` is the older single slide from December 2026, kept for reference.
 
 ## Setting Up
 
