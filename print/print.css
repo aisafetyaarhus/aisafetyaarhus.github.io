@@ -51,18 +51,8 @@ h1, h2, h3 {
   position: relative;
   background: var(--deep);
   color: #FFFFFF;
-  padding: calc(18mm + var(--b)) calc(24mm + var(--b)) 62mm;
-  min-height: calc(186mm + var(--b));
-}
-
-/* The Aarhus skyline sits on the bottom edge of the dark band, edge to edge. */
-.flyer-skyline {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: auto;
-  display: block;
+  padding: calc(18mm + var(--b)) calc(24mm + var(--b)) 12mm;
+  min-height: calc(146mm + var(--b));
 }
 
 .flyer-name {
@@ -90,8 +80,8 @@ h1, h2, h3 {
 .flyer-dolphin {
   position: absolute;
   right: calc(18mm + var(--b));
-  bottom: 66mm;
-  width: 90mm;
+  bottom: 14mm;
+  width: 104mm;
   height: auto;
 }
 
@@ -123,10 +113,10 @@ h1, h2, h3 {
 
 .flyer-rows li {
   display: grid;
-  grid-template-columns: 36mm 1fr 24mm;
+  grid-template-columns: 30mm 1fr;
   column-gap: 6mm;
   align-items: center;
-  padding: 4mm 0;
+  padding: 3mm 0;
   border-bottom: 0.4mm solid #DFE6E8;
 }
 
@@ -138,7 +128,24 @@ h1, h2, h3 {
   -webkit-text-stroke: 0.5mm var(--green);
 }
 
-.flyer-icon { width: 24mm; height: 24mm; display: block; }
+.flyer-icon { width: 22mm; height: 22mm; display: block; }
+
+/* The Aarhus skyline closes the page. The band takes the image's own navy, and the image fades at its sides. */
+.flyer-footer {
+  flex: none;
+  height: calc(64mm + var(--b));
+  background: #020D28;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.flyer-footer img {
+  height: 64mm;
+  width: auto;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
 
 .flyer-rows h3 {
   font-size: 9mm;
@@ -158,8 +165,8 @@ h1, h2, h3 {
   align-items: center;
   justify-content: space-between;
   gap: 10mm;
-  margin: 0 calc(24mm + var(--b)) var(--b);
-  padding: 4mm 0 8mm;
+  margin: 0 calc(24mm + var(--b));
+  padding: 4mm 0 6mm;
 }
 
 .flyer-label {
@@ -199,14 +206,16 @@ h1, h2, h3 {
   text-align: center;
 }
 
-.qr-main { width: 66mm; height: 66mm; display: block; }
-.qr-small { width: 48mm; height: 48mm; display: block; margin: 0 auto; }
+.qr-main { width: 58mm; height: 58mm; display: block; }
+.qr-small { width: 42mm; height: 42mm; display: block; margin: 0 auto; }
 
 .flyer-code figcaption {
   margin-top: 2mm;
   font-size: 5.5mm;
   line-height: 1.3;
 }
+
+.flyer-code figcaption { white-space: nowrap; }
 
 .flyer-code strong {
   display: block;
