@@ -51,8 +51,18 @@ h1, h2, h3 {
   position: relative;
   background: var(--deep);
   color: #FFFFFF;
-  padding: calc(18mm + var(--b)) calc(24mm + var(--b)) 12mm;
-  min-height: calc(158mm + var(--b));
+  padding: calc(18mm + var(--b)) calc(24mm + var(--b)) 62mm;
+  min-height: calc(186mm + var(--b));
+}
+
+/* The Aarhus skyline sits on the bottom edge of the dark band, edge to edge. */
+.flyer-skyline {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .flyer-name {
@@ -80,8 +90,8 @@ h1, h2, h3 {
 .flyer-dolphin {
   position: absolute;
   right: calc(18mm + var(--b));
-  bottom: 14mm;
-  width: 104mm;
+  bottom: 66mm;
+  width: 90mm;
   height: auto;
 }
 
@@ -113,9 +123,10 @@ h1, h2, h3 {
 
 .flyer-rows li {
   display: grid;
-  grid-template-columns: 36mm 1fr;
+  grid-template-columns: 36mm 1fr 24mm;
+  column-gap: 6mm;
   align-items: center;
-  padding: 5mm 0;
+  padding: 4mm 0;
   border-bottom: 0.4mm solid #DFE6E8;
 }
 
@@ -126,6 +137,8 @@ h1, h2, h3 {
   color: var(--mint);
   -webkit-text-stroke: 0.5mm var(--green);
 }
+
+.flyer-icon { width: 24mm; height: 24mm; display: block; }
 
 .flyer-rows h3 {
   font-size: 9mm;
@@ -146,7 +159,7 @@ h1, h2, h3 {
   justify-content: space-between;
   gap: 10mm;
   margin: 0 calc(24mm + var(--b)) var(--b);
-  padding: 8mm 0 12mm;
+  padding: 4mm 0 8mm;
 }
 
 .flyer-label {
